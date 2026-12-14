@@ -4,7 +4,7 @@ from charmed_kubeflow_chisme.testing import CharmSpec
 
 SELF_SIGNED_CERTIFICATES = CharmSpec(
     charm="self-signed-certificates",
-    channel="latest/edge",
+    channel="1/stable",
     trust=True,
 )
 DEX_AUTH = CharmSpec(
